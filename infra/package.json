@@ -1,0 +1,32 @@
+{
+  "name": "wintern-street-infra",
+  "version": "1.0.0",
+  "private": true,
+  "description": "AWS CDK app for THE STREET's real-time presence/plaza backend and the CloudFront caching layer in front of building embeds. Separate dependency tree from the Next.js app on purpose - CDK's toolchain and the app's don't need to share versions.",
+  "scripts": {
+    "build": "tsc",
+    "watch": "tsc -w",
+    "synth": "cdk synth",
+    "diff": "cdk diff",
+    "deploy": "cdk deploy --all",
+    "bootstrap": "cdk bootstrap",
+    "test": "vitest run"
+  },
+  "devDependencies": {
+    "@types/aws-lambda": "^8.10.146",
+    "@types/node": "^22.10.5",
+    "aws-cdk": "2.1132.0",
+    "esbuild": "^0.28.1",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.7.3",
+    "vitest": "^4.1.10"
+  },
+  "dependencies": {
+    "@aws-sdk/client-apigatewaymanagementapi": "^3.716.0",
+    "@aws-sdk/client-dynamodb": "^3.716.0",
+    "@aws-sdk/lib-dynamodb": "^3.716.0",
+    "aws-cdk-lib": "2.261.0",
+    "constructs": "^10.7.0",
+    "source-map-support": "^0.5.21"
+  }
+}
